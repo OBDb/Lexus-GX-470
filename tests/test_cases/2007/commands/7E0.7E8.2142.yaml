@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2142
+test_cases:
+- expected_values:
+    GX470_BAT_CURRENT: -75.60273
+  response: '7E80461423295'
+- expected_values:
+    GX470_BAT_CURRENT: -75.45396
+  response: 7E804614232BC
+- expected_values:
+    GX470_BAT_CURRENT: -75.38148
+  response: 7E804614232CF
+- expected_values:
+    GX470_BAT_CURRENT: -75.2327
+  response: 7E804614232F6
+- expected_values:
+    GX470_BAT_CURRENT: -75.1564
+  response: 7E8046142330A

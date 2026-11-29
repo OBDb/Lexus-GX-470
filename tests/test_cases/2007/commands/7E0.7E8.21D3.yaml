@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.21D3
+test_cases:
+- expected_values:
+    GX470_CRUISE_CTRL_ON: 0
+    GX470_CRUISE_CTRL_SPD: 0
+  response: 7E80761D30000800683
+- expected_values:
+    GX470_CRUISE_CTRL_ON: 0
+    GX470_CRUISE_CTRL_SPD: 0
+  response: 7E80761D30000800782
+- expected_values:
+    GX470_CRUISE_CTRL_ON: 0
+    GX470_CRUISE_CTRL_SPD: 0
+  response: 7E80761D30600800782
+- expected_values:
+    GX470_CRUISE_CTRL_ON: 0
+    GX470_CRUISE_CTRL_SPD: 0
+  response: 7E80761D31000800780
+- expected_values:
+    GX470_CRUISE_CTRL_ON: 0
+    GX470_CRUISE_CTRL_SPD: 0
+  response: 7E80761D31B0080077C
+- expected_values:
+    GX470_CRUISE_CTRL_ON: 0
+    GX470_CRUISE_CTRL_SPD: 0
+  response: 7E80761D31D0080007A
