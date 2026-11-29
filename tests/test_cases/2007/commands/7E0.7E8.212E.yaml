@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.212E
+test_cases:
+- expected_values:
+    GX470_EVAP_PURGE_DUTY_7E0: 40.39216
+  response: 7E803612E67
+- expected_values:
+    GX470_EVAP_PURGE_DUTY_7E0: 60.78431
+  response: 7E803612E9B
+- expected_values:
+    GX470_EVAP_PURGE_DUTY_7E0: 63.13725
+  response: 7E803612EA1
+- expected_values:
+    GX470_EVAP_PURGE_DUTY_7E0: 63.92157
+  response: 7E803612EA3
+- expected_values:
+    GX470_EVAP_PURGE_DUTY_7E0: 64.70588
+  response: 7E803612EA5
+- expected_values:
+    GX470_EVAP_PURGE_DUTY_7E0: 100
+  response: 7E803612EFF

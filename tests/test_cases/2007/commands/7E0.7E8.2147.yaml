@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2147
+test_cases:
+- expected_values:
+    GX470_EGR_STEP_POSITION: 120
+  response: '7E803614778'
+- expected_values:
+    GX470_EGR_STEP_POSITION: 121
+  response: '7E803614779'
+- expected_values:
+    GX470_EGR_STEP_POSITION: 125
+  response: 7E80361477D
+- expected_values:
+    GX470_EGR_STEP_POSITION: 141
+  response: 7E80361478D

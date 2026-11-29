@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.21F3
+test_cases:
+- expected_values:
+    GX470_FUEL_INJ_TIM: 1.792
+    GX470_INJ_WIDTH: 3.072
+  response: 7E80761F30EBC187E86
+- expected_values:
+    GX470_FUEL_INJ_TIM: 1.92
+    GX470_INJ_WIDTH: 3.968
+  response: 7E80761F30F2D1F8188
+- expected_values:
+    GX470_FUEL_INJ_TIM: 2.176
+    GX470_INJ_WIDTH: 3.328
+  response: 7E80761F311261A7C85
+- expected_values:
+    GX470_FUEL_INJ_TIM: 2.304
+    GX470_INJ_WIDTH: 3.712
+  response: 7E80761F3127C1D8188
+- expected_values:
+    GX470_FUEL_INJ_TIM: 2.432
+    GX470_INJ_WIDTH: 4.096
+  response: 7E80761F31388207F86
+- expected_values:
+    GX470_FUEL_INJ_TIM: 2.816
+    GX470_INJ_WIDTH: 4.352
+  response: 7E80761F31627227C83

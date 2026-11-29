@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2131
+test_cases:
+- expected_values:
+    GX470_VALVEMATIC_CURRENT: 23.48633
+  response: '7E80461310965'
+- expected_values:
+    GX470_VALVEMATIC_CURRENT: 23.49609
+  response: '7E80461310966'

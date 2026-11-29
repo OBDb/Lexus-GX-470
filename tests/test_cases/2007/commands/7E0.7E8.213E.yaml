@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.213E
+test_cases:
+- expected_values:
+    GX470_CAT_T_B1S2_V2: 379.6
+  response: 7E804613E1064
+- expected_values:
+    GX470_CAT_T_B1S2_V2: 380.5
+  response: 7E804613E106D
+- expected_values:
+    GX470_CAT_T_B1S2_V2: 381.7
+  response: 7E804613E1079
+- expected_values:
+    GX470_CAT_T_B1S2_V2: 391.9
+  response: 7E804613E10DF
+- expected_values:
+    GX470_CAT_T_B1S2_V2: 397.9
+  response: 7E804613E111B
+- expected_values:
+    GX470_CAT_T_B1S2_V2: 403.6
+  response: 7E804613E1154

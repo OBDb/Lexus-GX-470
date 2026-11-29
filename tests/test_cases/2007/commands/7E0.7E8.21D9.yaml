@@ -1,0 +1,50 @@
+command_id: 7E0.7E8.21D9
+test_cases:
+- expected_values:
+    GX470_ATF_T_V_14: -40
+    GX470_ATF_T_V_21: -36
+    GX470_ATF_T_V_5: 69.375
+    GX470_ATF_T_V_8: 78.125
+  response: |-
+    7E8100A61D900000004
+    7E8216D607620000000
+- expected_values:
+    GX470_ATF_T_V_14: -40
+    GX470_ATF_T_V_21: -36
+    GX470_ATF_T_V_5: 70
+    GX470_ATF_T_V_8: 78.75
+  response: |-
+    7E8100A61D900000004
+    7E8216E0076C0000000
+- expected_values:
+    GX470_ATF_T_V_14: -26.97266
+    GX470_ATF_T_V_21: -36
+    GX470_ATF_T_V_5: 67.5
+    GX470_ATF_T_V_8: 71.875
+  response: |-
+    7E8100A61D90D070004
+    7E8216B806FE0000000
+- expected_values:
+    GX470_ATF_T_V_14: -25.89453
+    GX470_ATF_T_V_21: -36
+    GX470_ATF_T_V_5: 68.125
+    GX470_ATF_T_V_8: 74.375
+  response: |-
+    7E8100A61D90E1B0004
+    7E8216C207260000000
+- expected_values:
+    GX470_ATF_T_V_14: -21.93359
+    GX470_ATF_T_V_21: -36
+    GX470_ATF_T_V_5: 70.625
+    GX470_ATF_T_V_8: 78.125
+  response: |-
+    7E8100A61D912110004
+    7E8216EA07620000000
+- expected_values:
+    GX470_ATF_T_V_14: -6.88281
+    GX470_ATF_T_V_21: -36
+    GX470_ATF_T_V_5: 69.375
+    GX470_ATF_T_V_8: 75.625
+  response: |-
+    7E8100A61D9211E0004
+    7E8216D6073A0000000
