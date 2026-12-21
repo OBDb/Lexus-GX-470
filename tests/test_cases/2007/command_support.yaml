@@ -47,6 +47,7 @@ supported_commands_by_ecu:
   - 014E:CLR_TIME
   - 0153:EVAP_VPA
   - 7E0.0104:LOAD_PCT
+  - 7E0.010F:IAT
   - 7E0.0110:MAF
   - 7E0.0131:CLR_DIST
   - 7E0.0143:LOAD_ABS
