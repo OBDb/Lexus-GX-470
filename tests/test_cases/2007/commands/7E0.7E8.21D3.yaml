@@ -7,7 +7,7 @@ test_cases:
 - expected_values:
     GX470_CRUISE_CTRL_ON: 0
     GX470_CRUISE_CTRL_SPD: 0
-  response: 7E80761D30000000780
+  response: 7E80761D3000000077E
 - expected_values:
     GX470_CRUISE_CTRL_ON: 0
     GX470_CRUISE_CTRL_SPD: 0
@@ -19,7 +19,7 @@ test_cases:
 - expected_values:
     GX470_CRUISE_CTRL_ON: 0
     GX470_CRUISE_CTRL_SPD: 0
-  response: 7E80761D31D0080007A
+  response: 7E80761D33A00800079
 - expected_values:
     GX470_CRUISE_CTRL_ON: 0
     GX470_CRUISE_CTRL_SPD: 0
