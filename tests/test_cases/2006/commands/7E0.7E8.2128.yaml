@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.2128
 test_cases:
 - expected_values:
-    GX470_ENG_BLOCK_28_RAW: 2145610067
-  response: 7E80661287FE36953
-- expected_values:
-    GX470_ENG_BLOCK_28_RAW: 2145741129
-  response: 7E80661287FE56949
+    GX470_ENG_BLOCK_28_RAW: 2140563715
+  response: 7E80661287F966903
 - expected_values:
     GX470_ENG_BLOCK_28_RAW: 2146199961
   response: 7E80661287FEC6999

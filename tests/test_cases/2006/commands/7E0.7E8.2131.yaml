@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     GX470_VALVEMATIC_CURRENT: 331.35742
   response: 7E8046131848B
+- expected_values:
+    GX470_VALVEMATIC_CURRENT: 339.23828
+  response: 7E804613187B2
