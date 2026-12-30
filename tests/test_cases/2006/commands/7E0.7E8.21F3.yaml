@@ -5,9 +5,9 @@ test_cases:
     GX470_INJ_WIDTH: 1.92
   response: 7E80761F3071E0F7D80
 - expected_values:
-    GX470_FUEL_INJ_TIM: 1.28
-    GX470_INJ_WIDTH: 2.432
-  response: 7E80761F30AF513838B
+    GX470_FUEL_INJ_TIM: 1.664
+    GX470_INJ_WIDTH: 2.688
+  response: 7E80761F30D0415CFDA
 - expected_values:
     GX470_FUEL_INJ_TIM: 2.176
     GX470_INJ_WIDTH: 3.584

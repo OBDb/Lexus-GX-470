@@ -1,0 +1,8 @@
+command_id: 7E0.014E
+test_cases:
+- expected_values:
+    CLR_TIME: 40214
+  response: 7E804414E9D16
+- expected_values:
+    CLR_TIME: 40217
+  response: 7E804414E9D19
