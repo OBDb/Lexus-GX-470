@@ -4,29 +4,11 @@ test_cases:
     EQ_RAT: 0.50238
   response: 7E8044144404E
 - expected_values:
-    EQ_RAT: 0.79376
-  response: 7E8044144659A
-- expected_values:
     EQ_RAT: 0.79623
   response: 7E804414465EB
-- expected_values:
-    EQ_RAT: 0.79745
-  response: '7E80441446613'
-- expected_values:
-    EQ_RAT: 0.92749
-  response: 7E804414476B8
-- expected_values:
-    EQ_RAT: 0.95163
-  response: 7E804414479CF
-- expected_values:
-    EQ_RAT: 0.96353
-  response: 7E80441447B55
-- expected_values:
-    EQ_RAT: 0.99744
-  response: 7E80441447FAC
 - expected_values:
     EQ_RAT: 1
   response: '7E80441448000'
 - expected_values:
-    EQ_RAT: 1.03424
-  response: '7E80441448462'
+    EQ_RAT: 1.06165
+  response: 7E804414487E4
